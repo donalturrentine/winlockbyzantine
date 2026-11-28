@@ -1,2 +1,2 @@
 # winlockbyzantine
-Website for Byzantine Catholic Outreach in Winlock, Washington
+Website for Dormition of the Holy Theotokos Byzantine Catholic Mission in Winlock, Washington
